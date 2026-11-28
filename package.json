@@ -1,0 +1,20 @@
+{
+  "name": "regiftadmin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static prebuilt site ready'"
+  },
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "@netlify/functions": "^2.8.2",
+    "drizzle-orm": "beta"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "drizzle-kit": "beta",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.0"
+  }
+}

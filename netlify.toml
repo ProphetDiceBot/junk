@@ -1,7 +1,16 @@
-# The repository contains a prebuilt static site (index.html + assets/),
-# so there is nothing to compile. This overrides the "npm run build"
-# command configured in the Netlify UI, which failed because there is no
-# package.json.
 [build]
-  command = "echo 'Prebuilt static site - no build step'"
+  command = "echo 'Static prebuilt site ready'"
   publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
