@@ -1,0 +1,6 @@
+{
+  "name": "VaultDrop",
+  "description": "Digital voucher vendor Telegram bot with crypto payment verification, instant gift code delivery, role-based menu and stock control, anti-dump security, AI support, and live admin alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
