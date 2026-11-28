@@ -1,0 +1,7 @@
+# The repository contains a prebuilt static site (index.html + assets/),
+# so there is nothing to compile. This overrides the "npm run build"
+# command configured in the Netlify UI, which failed because there is no
+# package.json.
+[build]
+  command = "echo 'Prebuilt static site - no build step'"
+  publish = "."
